@@ -62,13 +62,7 @@ Checking whether a slot is free and then saving leaves a gap where two people ca
 
 ## Deploying
 
-The API can also serve the built website, so one Node.js host is enough:
-
-1. Set `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `FRONTEND_URL`, `ADMIN_EMAIL` and `ADMIN_PASSWORD`.
-2. Build with `npm run setup && npm run build`. If the host skips dev dependencies in production, use `npm run setup --include=dev`.
-3. Start with `npm start`.
-
-A new production database starts empty. Log in as the admin to add nurses and treatments.
+The API can also serve the built website, so one Node.js host is enough. Set `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `FRONTEND_URL`, `ADMIN_EMAIL` and `ADMIN_PASSWORD`, then run `npm run setup --include=dev`, `npm run build` and `npm start`.
 
 ## Project structure
 
