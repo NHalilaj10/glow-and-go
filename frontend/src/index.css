@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+.active hr {
+  @apply block;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full bg-orange-700 px-5 py-2 font-semibold text-white shadow-sm transition-colors cursor-pointer hover:bg-orange-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-gray-400 bg-white px-5 py-2 font-medium text-gray-700 transition-colors cursor-pointer hover:border-orange-700 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .field {
+    @apply mt-1 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-gray-800 focus:border-orange-600 focus:outline-2 focus:outline-orange-200;
+  }
+  .card {
+    @apply rounded-xl border border-gray-200 bg-white p-5;
+  }
+  .page-title {
+    @apply text-3xl font-semibold tracking-wide text-gray-800;
+  }
+}
